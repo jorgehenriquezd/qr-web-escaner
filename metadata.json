@@ -1,0 +1,6 @@
+{
+  "name": "Escáner QR",
+  "description": "Escanea códigos QR en tiempo real con tu cámara o subiendo imágenes, gestiona un historial seguro y genera nuevos códigos QR de manera sencilla.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
